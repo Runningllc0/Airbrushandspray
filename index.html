@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Airbrush &amp; Spray Tanning Upper East Side | New York Sun Club</title>
+<meta name="description" content="New York Sun Club offers luxury airbrush and spray tanning on the Upper East Side, NYC. Book your custom glow today at 1459 3rd Ave, New York, NY.">
+<style>
+  :root{
+    --pink-bg:#FFE4EC;
+    --pink-bg-soft:#FFF0F5;
+    --text-dark:#1a1a1a;
+    --link-blue:#0000EE;
+    --accent-pink:#FF6FA5;
+    --accent-pink-dark:#E0538A;
+    --white:#FFFFFF;
+  }
+
+  *{
+    box-sizing:border-box;
+    margin:0;
+    padding:0;
+  }
+
+  html{
+    scroll-behavior:smooth;
+  }
+
+  body{
+    background-color:var(--pink-bg);
+    color:var(--text-dark);
+    font-family:'Segoe UI', Verdana, Arial, sans-serif;
+    line-height:1.7;
+  }
+
+  a{
+    color:var(--link-blue);
+    text-decoration:underline;
+  }
+
+  a:hover{
+    color:var(--accent-pink-dark);
+  }
+
+  /* ---------- HEADER ---------- */
+  header{
+    position:sticky;
+    top:0;
+    z-index:999;
+    background-color:var(--white);
+    box-shadow:0 2px 8px rgba(0,0,0,0.08);
+    text-align:center;
+    padding:14px 20px;
+  }
+
+  header img.logo{
+    max-height:70px;
+    display:block;
+    margin:0 auto 12px auto;
+  }
+
+  nav ul{
+    list-style:none;
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:24px;
+  }
+
+  nav ul li a{
+    font-weight:600;
+    text-decoration:underline;
+    font-size:15px;
+  }
+
+  /* ---------- HERO ---------- */
+  .hero{
+    text-align:center;
+    padding:60px 20px 40px 20px;
+    background:linear-gradient(180deg, var(--pink-bg-soft), var(--pink-bg));
+  }
+
+  .hero h1{
+    font-size:2.2rem;
+    color:var(--text-dark);
+    margin-bottom:16px;
+  }
+
+  .hero p{
+    max-width:700px;
+    margin:0 auto 20px auto;
+    font-size:1.05rem;
+  }
+
+  .cta-button{
+    display:inline-block;
+    background-color:var(--accent-pink);
+    color:var(--white) !important;
+    padding:14px 34px;
+    border-radius:30px;
+    font-weight:700;
+    font-size:1rem;
+    text-decoration:none;
+    margin-top:10px;
+    box-shadow:0 4px 10px rgba(0,0,0,0.15);
+  }
+
+  .cta-button:hover{
+    background-color:var(--accent-pink-dark);
+  }
+
+  /* ---------- SECTIONS ---------- */
+  section{
+    max-width:900px;
+    margin:0 auto;
+    padding:50px 24px;
+  }
+
+  section h2{
+    font-size:1.7rem;
+    margin-bottom:20px;
+    border-bottom:3px solid var(--accent-pink);
+    display:inline-block;
+    padding-bottom:6px;
+  }
+
+  section p{
+    margin-bottom:18px;
+    font-size:1.02rem;
+  }
+
+  ul.service-list{
+    margin:20px 0 20px 20px;
+  }
+
+  ul.service-list li{
+    margin-bottom:14px;
+    font-size:1.02rem;
+  }
+
+  .alt-bg{
+    background-color:var(--white);
+  }
+
+  .callout{
+    background-color:var(--white);
+    border-left:6px solid var(--accent-pink);
+    padding:20px 24px;
+    border-radius:6px;
+    margin:24px 0;
+  }
+
+  /* ---------- MAP ---------- */
+  .map-wrap{
+    max-width:900px;
+    margin:0 auto;
+    padding:0 24px 50px 24px;
+    text-align:center;
+  }
+
+  .map-wrap iframe{
+    width:100%;
+    height:400px;
+    border:0;
+    border-radius:10px;
+    box-shadow:0 4px 14px rgba(0,0,0,0.12);
+  }
+
+  /* ---------- BLOG EMBED ---------- */
+  .blog-embed{
+    max-width:900px;
+    margin:0 auto;
+    padding:0 24px 50px 24px;
+    text-align:center;
+  }
+
+  .blog-embed iframe{
+    width:100%;
+    height:600px;
+    border:0;
+    border-radius:10px;
+    box-shadow:0 4px 14px rgba(0,0,0,0.12);
+  }
+
+  /* ---------- SOCIAL ---------- */
+  .social{
+    text-align:center;
+    padding:40px 20px 20px 20px;
+  }
+
+  .social h2{
+    border:none;
+  }
+
+  .social-icons{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:18px;
+    margin-top:20px;
+  }
+
+  .social-icons a{
+    display:inline-block;
+    background-color:var(--accent-pink);
+    color:var(--white) !important;
+    width:46px;
+    height:46px;
+    line-height:46px;
+    border-radius:50%;
+    text-decoration:none !important;
+    font-size:0.8rem;
+    font-weight:700;
+  }
+
+  .social-icons a:hover{
+    background-color:var(--accent-pink-dark);
+  }
+
+  /* ---------- FOOTER ---------- */
+  footer{
+    background-color:var(--white);
+    text-align:center;
+    padding:30px 20px;
+    font-size:0.9rem;
+    color:var(--text-dark);
+  }
+
+  footer p{
+    margin-bottom:8px;
+  }
+
+  @media (max-width:600px){
+    .hero h1{font-size:1.6rem;}
+    section h2{font-size:1.4rem;}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <img class="logo" src="https://s.floomby.com/uploads/s/220526/ynw6gokq.jpg?download=1&name=Screenshot-22-05-2026%2012:20:01.jpg" alt="New York Sun Club Logo">
+  <nav>
+    <ul>
+      <li><a href="#about">About</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#why-us">Why Choose Us</a></li>
+      <li><a href="#location">Location</a></li>
+      <li><a href="#blog">Blog</a></li>
+      <li><a href="tel:2127761000">Call Now</a></li>
+    </ul>
+  </nav>
+</header>
+
+<div class="hero">
+  <h1>Airbrush &amp; Spray Tanning on the Upper East Side</h1>
+  <p>You want a natural, streak-free glow without the sun damage. New York Sun Club delivers premium airbrush tanning and <a href="http://www.nysunclub.com/ "style="color: dark pink;"> Spray Tanning </a> in a private, luxury studio at 1459 3rd Ave, New York, NY 10028.</p>
+  <a class="cta-button" href="tel:2127761000">Call 212-776-1000</a>
+</div>
+
+<section id="about">
+  <h2>Your Trusted Tanning Salon on the Upper East Side</h2>
+  <p>You deserve a tan that looks like you just stepped off a beach in the Hamptons, not one that looks orange, patchy, or fake. At New York Sun Club, you get a custom airbrush tan applied by trained technicians who understand skin tone, undertone, and finish.</p>
+  <p>When you search <strong><a href="http://www.nysunclub.com/ "style="color: dark pink;"> tanning Upper East Side </a></strong> or <strong>tanning near me</strong>, you want a salon that treats your time and your skin with respect. That's exactly what you get here. You walk in, you get matched to the right solution for your skin, and you walk out with a glow that lasts.</p>
+  <p>You can reach us any time at <a href="tel:2127761000">212-776-1000</a> or visit <a href="http://www.nysunclub.com" target="_blank" rel="noopener">nysunclub.com</a> to book your appointment online.</p>
+</section>
+
+<section id="services" class="alt-bg">
+
+<img src="https://nysunclub.com/2019/wp-content/uploads/2018/02/air02.jpg" width="100%">
+
+  <h2>Spray Tanning Services Built Around You</h2>
+  <p>You control your color. Every airbrush tanning session at New York Sun Club is customized to your skin type, your event, and your desired shade. Here's what you get:</p>
+  <ul class="service-list">
+    <li><strong>Custom Airbrush Tanning:</strong> You choose your shade — light, medium, or dark — and your technician hand-sprays your tan for even coverage on your face, arms, legs, and back.</li>
+    <li><strong>Rapid Spray Tanning:</strong> You need a fast solution before a same-day event? You get a quick-dry formula that rinses off in as little as 2-4 hours.</li>
+    <li><strong>Bridal &amp; Event Tanning:</strong> You get a flawless glow for your wedding, prom, or photoshoot with a trial session available before your big day.</li>
+    <li><strong>Organic Spray Tan Solutions:</strong> You get DHA-based, paraben-free formulas that are gentle on sensitive skin and free of harsh chemicals.</li>
+    <li><strong>Private Tanning Suites:</strong> You never share your session. Every appointment happens in a private room designed for your comfort.</li>
+  </ul>
+  <div class="callout">
+    <p><strong>You skip the tanning bed risks.</strong> UV tanning increases your exposure to skin damage and premature aging. Spray tanning gives you the same bronzed look, on your schedule, with zero UV exposure.</p>
+  </div>
+</section>
+ <img src="https://nysunclub.com/2019/wp-content/uploads/2018/02/cryo.jpg" width="100%">
+
+<section id="why-us">
+  <h2>Why Upper East Side Residents Choose New York Sun Club</h2>
+  <p>You have tanning salons all over Manhattan. Here's why New York Sun Club stands out as the go-to spot for <strong><a href="http://www.nysunclub.com/ "style="color: dark pink;"> Upper East Side tanning </a></strong>:</p>
+  <ul class="service-list">
+    <li><strong>Prime Location:</strong> You'll find us at 1459 3rd Ave, fl 3, right in the heart of the Upper East Side, easy to reach whether you're coming from work or home.</li>
+    <li><strong>Trained Technicians:</strong> You get sprayed by professionals who know how to contour your color for a natural, sun-kissed result, not a flat, uniform coat.</li>
+    <li><strong>Flexible Booking:</strong> You book online in minutes through nysunclub.com or call 212-776-1000 to schedule around your calendar.</li>
+    <li><strong>Clean, Private Studio:</strong> You tan in a fresh, sanitized suite every single visit.</li>
+    <li><strong>Loyal Clientele:</strong> You join a community of repeat clients who trust New York Sun Club for every wedding, vacation, and event on their calendar.</li>
+  </ul>
+  <p>You're not just booking a spray tan. You're booking a consistent, reliable glow you can count on every time you visit.</p>
+</section>
+<img src="https://nysunclub.com/2019/wp-content/uploads/2018/02/fit.jpg" width="100%">
+
+<section id="location" class="alt-bg">
+  <h2>Visit Us on the Upper East Side</h2>
+  <p>You can find New York Sun Club at 1459 3rd Ave, fl 3, New York, NY 10028. Stop by, or call ahead at <a href="tel:2127761000">212-776-1000</a> to reserve your spot.</p>
+</section>
+
+<div class="map-wrap">
+  <iframe
+    src="https://www.google.com/maps?q=New+York+Sun+Club+1459+3rd+Ave+New+York+NY+10028&output=embed"
+    allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="New York Sun Club Google Map">
+  </iframe>
+  <p style="margin-top:12px;"><a href="https://maps.app.goo.gl/QVB42rBdPJZJV45n7" target="_blank" rel="noopener">Get Directions on Google Maps</a></p>
+</div>
+
+<section>
+  <h2>Book Your Glow Today</h2>
+  <p>You don't have to settle for a tanning bed, a bad DIY tan, or a salon that rushes you through the door. New York Sun Club gives you a custom airbrush tan, a private suite, and a team that knows exactly how to get your color right.</p>
+  <p><a class="cta-button" href="tel:2127761000">Call 212-776-1000</a> &nbsp; or &nbsp; <a href="http://www.nysunclub.com" target="_blank" rel="noopener">Book Online at nysunclub.com</a></p>
+  <p style="margin-top:24px; font-weight:600;">Ready for a glow that turns heads? What are you waiting for?</p>
+</section>
+
+<div class="blog-embed" id="blog">
+  <h2>From Our Blog</h2>
+  <iframe src="https://newyorksunclub22.blogspot.com/p/home.html" title="New York Sun Club Blog"></iframe>
+</div>
+
+<div class="social">
+  <h2>Follow New York Sun Club</h2>
+  <div class="social-icons">
+    <a href="https://www.instagram.com/newyorksunclub/" target="_blank" rel="noopener" title="Instagram">IG</a>
+    <a href="https://www.facebook.com/NYSunClub/" target="_blank" rel="noopener" title="Facebook">FB</a>
+    <a href="https://www.linkedin.com/company/new-york-sun-club-tanning-airbrush-salon" target="_blank" rel="noopener" title="LinkedIn">IN</a>
+    <a href="https://x.com/SunYork86368" target="_blank" rel="noopener" title="X (Twitter)">X</a>
+    <a href="https://www.pinterest.com/newyorksunclub/_pins/" target="_blank" rel="noopener" title="Pinterest">P</a>
+    <a href="https://www.youtube.com/channel/UCan0nv98BjHrGj_3hmlIyfg" target="_blank" rel="noopener" title="YouTube">YT</a>
+    <a href="https://maps.app.goo.gl/QVB42rBdPJZJV45n7" target="_blank" rel="noopener" title="Google Maps">GM</a>
+  </div>
+</div>
+
+<footer>
+  <p><strong>New York Sun Club - Tanning &amp; Airbrush Salon</strong></p>
+  <p>1459 3rd Ave, fl 3, New York, NY 10028</p>
+  <p><a href="tel:2127761000">212-776-1000</a> &nbsp;|&nbsp; <a href="http://www.nysunclub.com" target="_blank" rel="noopener">www.nysunclub.com</a></p>
+  <p>&copy; 2026 New York Sun Club. All rights reserved.</p>
+</footer>
+
+</body>
+</html>>
